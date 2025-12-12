@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>uprak portofolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- NAV -->
+  <header class="nav">
+    <div class="container nav__wrap">
+      <a class="brand" href="#home">EGITA NUR DIARTI<span>&bull;</span></a>
+      <nav class="nav__links">
+        <a href="#about" class="btn btn--sm">Tentang</a>
+        <a href="#projects" class="btn btn--sm">Project</a>
+        <a href="#contact" class="btn btn--sm">Kontak</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section id="home" class="hero global-slide-up">
+    <div class="container hero__grid">
+      <div class="hero__text">
+        <img src="assets gita/WhatsApp Image 2025-11-14 at 08.37.17_519a5408.jpg" alt="keyno"
+          style="width: 25%;height: 15%;border-radius: 20%;">
+        <p class="eyebrow">Junior Programmer</p>
+        <h1>HAI, SAYA <span class="accent">EGITA</span></h1>
+        <p class="lead">Saya adalah seorang junior programmer yang masih belajar mengoding.
+            belum mengerti banyak dan masih dalam tahap pengembangan skill.
+        </p>
+      </div>
+      <div class="hero__image">
+        <img src="https://fiverr-res.cloudinary.com/images/t_main1,q_auto,f_auto,q_auto,f_auto/gigs/179062195/original/b70c8c4aa6771ce6c2dfa1ce420f96c0d8fe3f50/design-your-product-logo.png" alt="Workspace minimalis" />
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="section section--alt global-slide-up">
+    <div class="container grid-2">
+      <div>
+        <h2>Tentang Saya</h2>
+        <p>saya adalah seorang junior programmer dan siswa hobi saya bermain badminton, bernyanyi, dan jajan.
+        </p>
+        <p>⚙ Skill Saya<br>
+
+          💻 Web Development<br>
+
+          <li>HTML, CSS,
+          </li>
+        </p>
+      </div>
+      <div class="card">
+        <h3>Info Singkat</h3>
+        <ul class="list">
+          <li><strong>Lokasi:</strong> depok, Indonesia</li>
+          <li><strong>Fokus:</strong> UI/UX, Frontend</li>
+          <li><strong>Email:</strong> <a href="mailto:egitanurdiarti@gmail.com">egitanurdiarti@gmail.com</a></li>
+          <li><strong>GitHub:</strong> <a href="#">dupin-ui</a></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="section global-slide-up">
+    <div class="container">
+      <div class="section__head">
+        <h2>Project Pilihan</h2>
+        <p class="muted">Tiga Project Utama</p>
+      </div>
+
+      <div class="cards three">
+        <article class="project">
+          <img class="project__img" src="assets gita/WhatsApp Image 2025-11-14 at 08.32.02_f2e8d76b.jpg" alt="Design System" />
+          <div class="project__body">
+            <h3>merancang lego doraemon</h3>
+            <p>.</p>
+            <div class="tags"><span>HTML</span><span>CSS</span></div>
+          </div>
+        </article>
+
+        <article class="project">
+          <img class="project__img" src="assets gita/WhatsApp Image 2025-11-14 at 08.37.17_bb7ffdb9.jpg" alt="Analytics" />
+          <div class="project__body">
+            <h3>kepala hellokity</h3>
+            <p>membuat kepala dari suatu karakter menggunakan html & css.</p>
+            <div class="tags"><span>HTML</span><span>CSS</span></div>
+          </div>
+        </article>
+
+        <article class="project">
+          <img class="project__img" src="assets gita/WhatsApp Image 2025-11-14 at 08.34.43_dbbd2481.jpg" alt="App-Jadwal" />
+          <div class="project__body">
+            <h3>jadwal pelajaran</h3>
+            <p>membuat jadwal pelajaran menggunakan html & css</p>
+            <div class="tags"><span>HTML</span><span>CSS</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section section--alt global-slide-up">
+    <div class="container center">
+      <h2>Kontak</h2>
+      <p class="muted">Ingin kolaborasi? Silahkan kirim email,saya akan segera membalasmu ☺.</p>
+      <div class="actions">
+        <a class="btn" href="mailto:egitanurdiarti@gmail.com">
+          Email Saya
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer global-slide-up">
+    <div class="container foot__wrap">
+      <small>© <span id="year"></span> Davin alvaro. Portofolio.</small>
+      <a class="link" href="#home">Kembali ke atas ↑</a>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+
+</body>
+
+</html>
